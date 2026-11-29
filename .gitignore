@@ -1,0 +1,32 @@
+# Quartus build output and local state
+/db/
+/greybox_tmp/
+/incremental_db/
+/output_files/
+/simulation/
+*.qws
+*.srf
+/c5_pin_model_dump.txt
+
+# ModelSim output
+/work/
+/transcript
+*.wlf
+*.mpf
+*.cr.mti
+/sprite_ROM.ver
+
+# IP files outside the Quartus build and ModelSim flow
+/CLOCK25_PLL.bsf
+/CLOCK25_PLL.ppf
+/CLOCK25_PLL_0002.v
+/CLOCK25_PLL_sim.f
+/CLOCK25_PLL_sim/*
+!/CLOCK25_PLL_sim/CLOCK25_PLL.vo
+
+# Backups and submission materials
+*.bak
+/unused/
+/EE_CSE 371 Lab 6 Report.pdf
+/lab6_video.mp4
+/lab6_video_zimuy_yifan001.txt
